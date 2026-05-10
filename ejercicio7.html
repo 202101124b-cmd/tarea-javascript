@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 7 – Descuento de producto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="ejercicio.css"/>
+  <style>
+    .multi-result { display: flex; flex-direction: column; gap: 0.75rem; }
+    .result-row { display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0; border-bottom: 1px solid var(--border); }
+    .result-row:last-child { border-bottom: none; }
+    .result-row .rk { font-family: 'Space Mono', monospace; font-size: 0.75rem; color: var(--muted); }
+    .result-row .rv { font-weight: 700; font-size: 1.1rem; }
+    .result-row .rv.final { color: var(--accent); font-size: 1.5rem; }
+    .result-row .rv.desc { color: #ff6b6b; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <a href="index.html" class="back">← Volver al menú</a>
+  <span class="badge badge-b">B · Ejercicio 07</span>
+  <h1>Descuento de <span>Producto</span></h1>
+  <p class="enunciado">
+    Calcular el precio final de un producto después de aplicar un descuento.
+    Mostrar el precio original, el descuento y el precio final.
+  </p>
+  <div class="result-box">
+    <div class="multi-result">
+      <div class="result-row">
+        <span class="rk">Precio original:</span>
+        <span class="rv" id="precio-original"></span>
+      </div>
+      <div class="result-row">
+        <span class="rk">Descuento (20%):</span>
+        <span class="rv desc" id="descuento"></span>
+      </div>
+      <div class="result-row">
+        <span class="rk">Precio final:</span>
+        <span class="rv final" id="precio-final"></span>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="ejercicio7.js"></script>
+</body>
+</html>

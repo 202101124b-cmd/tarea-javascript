@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 3 – Promedio de notas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="ejercicio.css"/>
+</head>
+<body>
+<div class="container">
+  <a href="index.html" class="back">← Volver al menú</a>
+  <span class="badge badge-a">A · Ejercicio 03</span>
+  <h1>Promedio de <span>tres notas</span></h1>
+  <p class="enunciado">
+    Crear una página HTML que calcule el promedio de tres notas de un
+    estudiante usando JavaScript embebido. El resultado debe mostrarse en pantalla.
+  </p>
+  <div class="datos">
+    <div class="dato"><div class="dk">Nota 1</div><div class="dv">14</div></div>
+    <div class="dato"><div class="dk">Nota 2</div><div class="dv">16</div></div>
+    <div class="dato"><div class="dk">Nota 3</div><div class="dv">18</div></div>
+  </div>
+  <div class="result-box">
+    <div class="label">El promedio es:</div>
+    <div class="value green" id="resultado"></div>
+  </div>
+</div>
+<script>
+  var nota1 = 14;
+  var nota2 = 16;
+  var nota3 = 18;
+  var promedio = (nota1 + nota2 + nota3) / 3;
+  document.getElementById("resultado").textContent = promedio;
+</script>
+</body>
+</html>

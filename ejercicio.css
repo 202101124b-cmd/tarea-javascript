@@ -1,0 +1,31 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0d0d0d; --card: #161616; --border: #2a2a2a;
+  --accent: #f0e040; --accent2: #40e0f0;
+  --text: #e8e8e8; --muted: #888;
+  --a: #ff6b6b; --b: #40e0f0; --green: #4ef07a;
+}
+body { background: var(--bg); color: var(--text); font-family: 'Syne', sans-serif; min-height: 100vh; padding: 2rem 1rem; }
+.back { display: inline-flex; align-items: center; gap: 0.4rem; font-family: 'Space Mono', monospace; font-size: 0.75rem; color: var(--muted); text-decoration: none; border: 1px solid var(--border); padding: 0.3rem 0.75rem; margin-bottom: 2rem; transition: color 0.2s, border-color 0.2s; }
+.back:hover { color: var(--accent); border-color: var(--accent); }
+.container { max-width: 680px; margin: 0 auto; }
+.badge { font-family: 'Space Mono', monospace; font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; display: inline-block; padding: 0.2rem 0.6rem; margin-bottom: 1rem; }
+.badge-a { background: var(--a); color: #0d0d0d; }
+.badge-b { background: var(--b); color: #0d0d0d; }
+h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+h1 span { color: var(--accent); }
+.enunciado { font-family: 'Space Mono', monospace; font-size: 0.82rem; color: var(--muted); line-height: 1.7; margin: 1rem 0 1.5rem; padding: 1rem; border-left: 3px solid var(--border); }
+.result-box { background: var(--card); border: 1px solid var(--border); padding: 1.5rem 2rem; margin-top: 1rem; }
+.result-box .label { font-family: 'Space Mono', monospace; font-size: 0.7rem; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.5rem; }
+.result-box .value { font-size: 1.6rem; font-weight: 800; color: var(--accent); }
+.result-box .value.blue { color: var(--b); }
+.result-box .value.green { color: var(--green); }
+.datos { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.dato { background: var(--card); border: 1px solid var(--border); padding: 0.6rem 1rem; }
+.dato .dk { font-family: 'Space Mono', monospace; font-size: 0.65rem; color: var(--muted); }
+.dato .dv { font-weight: 700; font-size: 1rem; }
+.tabla { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+.tabla tr td { padding: 0.5rem 1rem; border-bottom: 1px solid var(--border); font-family: 'Space Mono', monospace; font-size: 0.85rem; }
+.tabla tr:last-child td { border-bottom: none; }
+.tabla tr td:first-child { color: var(--muted); }
+.tabla tr td:last-child { color: var(--accent); font-weight: 700; }

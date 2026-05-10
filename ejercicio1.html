@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 1 – Suma de dos números</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="ejercicio.css"/>
+</head>
+<body>
+<div class="container">
+  <a href="index.html" class="back">← Volver al menú</a>
+  <span class="badge badge-a">A · Ejercicio 01</span>
+  <h1>Suma de <span>dos números</span></h1>
+  <p class="enunciado">
+    Crear una página HTML que permita sumar dos números definidos en el código
+    JavaScript embebido. El resultado debe mostrarse dentro de la página.
+  </p>
+  <div class="datos">
+    <div class="dato"><div class="dk">Número 1</div><div class="dv">15</div></div>
+    <div class="dato"><div class="dk">Número 2</div><div class="dv">8</div></div>
+  </div>
+  <div class="result-box">
+    <div class="label">La suma de 15 + 8 es:</div>
+    <div class="value" id="resultado"></div>
+  </div>
+</div>
+<script>
+  var numero1 = 15;
+  var numero2 = 8;
+  var suma = numero1 + numero2;
+  document.getElementById("resultado").textContent = suma;
+</script>
+</body>
+</html>

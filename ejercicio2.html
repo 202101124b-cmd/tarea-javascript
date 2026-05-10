@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 2 – Par o Impar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="ejercicio.css"/>
+</head>
+<body>
+<div class="container">
+  <a href="index.html" class="back">← Volver al menú</a>
+  <span class="badge badge-a">A · Ejercicio 02</span>
+  <h1>Par o <span>Impar</span></h1>
+  <p class="enunciado">
+    Crear un programa en JavaScript embebido que evalúe si un número
+    es par o impar y muestre el resultado en la página HTML.
+  </p>
+  <div class="datos">
+    <div class="dato"><div class="dk">Número evaluado</div><div class="dv">12</div></div>
+  </div>
+  <div class="result-box">
+    <div class="label">El número 12 es:</div>
+    <div class="value" id="resultado"></div>
+  </div>
+</div>
+<script>
+  var numero = 12;
+  if (numero % 2 === 0) {
+    document.getElementById("resultado").textContent = "PAR";
+  } else {
+    document.getElementById("resultado").textContent = "IMPAR";
+  }
+</script>
+</body>
+</html>

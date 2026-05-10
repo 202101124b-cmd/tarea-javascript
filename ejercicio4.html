@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 4 – Mayor o Menor de edad</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="ejercicio.css"/>
+</head>
+<body>
+<div class="container">
+  <a href="index.html" class="back">← Volver al menú</a>
+  <span class="badge badge-a">A · Ejercicio 04</span>
+  <h1>Mayor o <span>Menor de edad</span></h1>
+  <p class="enunciado">
+    Crear un programa en JavaScript embebido que evalúe la edad de una
+    persona y muestre si es menor de edad o mayor de edad.
+  </p>
+  <div class="datos">
+    <div class="dato"><div class="dk">Edad ingresada</div><div class="dv">20 años</div></div>
+  </div>
+  <div class="result-box">
+    <div class="label">Resultado:</div>
+    <div class="value blue" id="resultado"></div>
+  </div>
+</div>
+<script>
+  var edad = 20;
+  if (edad >= 18) {
+    document.getElementById("resultado").textContent = "MAYOR DE EDAD";
+  } else {
+    document.getElementById("resultado").textContent = "MENOR DE EDAD";
+  }
+</script>
+</body>
+</html>
